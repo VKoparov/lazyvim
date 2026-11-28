@@ -7,7 +7,7 @@ return {
         -- or leave it empty to use the default settings
         window = {
           backdrop = 1,
-          width = 80, -- width of the Zen window
+          width = 160, -- width of the Zen window
           height = 1, -- height of the Zen window
           options = {
             -- signcolumn = "no", -- disable signcolumn
